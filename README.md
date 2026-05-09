@@ -18,9 +18,10 @@ bank-marketing-analysis/
 
 ## Данные
 
-Источник: Bank Marketing Dataset (Kaggle), link(https://www.kaggle.com/datasets/janiobachmann/bank-marketing-dataset)
+Источник: Bank Marketing Dataset (Kaggle)
 11 162 строки, 17 признаков
 Целевая переменная: deposit (yes/no)
+Скачать датасет: https://www.kaggle.com/datasets/janiobachmann/bank-marketing-dataset
 
 ## Ключевые инсайты
 
