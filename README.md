@@ -22,9 +22,10 @@ bank-marketing-analysis/
 
 ## Данные
 
-Источник: Bank Marketing Dataset (Kaggle), link(https://www.kaggle.com/datasets/janiobachmann/bank-marketing-dataset)
+Источник: Bank Marketing Dataset (Kaggle)
 11 162 строки, 17 признаков
 Целевая переменная: deposit (yes/no)
+Скачать датасет: https://www.kaggle.com/datasets/janiobachmann/bank-marketing-dataset
 
 ## Ключевые инсайты
 
@@ -55,6 +56,11 @@ ROC-AUC вероятно снизится до 0.80-0.82.
 
 ## Стек
 
+<<<<<<< HEAD
 Python, Pandas, NumPy, Scikit-learn, Matplotlib,
 Seaborn, SQLite
 
+=======
+Python, Pandas, NumPy, Scikit-learn, Matplotlib, 
+Seaborn, SQLite
+>>>>>>> 53a368b3c1b0823f13db288441457731e3a30251
